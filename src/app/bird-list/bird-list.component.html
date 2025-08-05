@@ -1,15 +1,15 @@
 <p>bird-list works!</p>
+
+@for (bird of birds; track bird.id) {
 <div class="bird-item">
-    <h3>{{birds[0].title}}</h3>
-    <img [src]="birds[0].img" width="100"> 
-    <p>{{birds[0].description}}</p>
-    <p>{{birds[0].location}}</p>
-    <button (click)="viewDetails()">View Birds</button>
+    <h3>{{bird.title}}</h3>
+    <img [src]="bird.img" width="100"> 
+    <p>{{bird.description}}</p>
+    <p>{{bird.location}}</p>
+    @if (bird.location == 'sadsadsa') {
+<div class="birdFound">It's been found!!!</div>
+    }
+    <button (click)="viewDetails(bird.title)">View Birds</button>
 </div>
-<div class="bird-item">
-    <h3>{{birds[1].title}}</h3>
-    <img [src]="birds[0].img" width="100"> 
-    <p>{{birds[1].description}}</p>
-    <p>{{birds[1].location}}</p>
-    <button (click)="viewDetails()">View Birds</button>
-</div>
+}
+

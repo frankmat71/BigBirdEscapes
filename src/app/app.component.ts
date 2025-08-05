@@ -1,14 +1,17 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { BirdListComponent } from './bird-list/bird-list.component';
+import { HeaderComponent } from './header/header.component';
+import { HomeComponent } from './home/home.component';
 
 @Component({
     selector: 'app-root',
-    imports: [RouterOutlet, BirdListComponent],
+    imports: [RouterOutlet, HeaderComponent, HomeComponent],
     templateUrl: './app.component.html',
     styleUrl: './app.component.css'
 })
-export class AppComponent {
-  title = 'FrankBird';
-}
 
+
+export class AppComponent {
+  title = 'Big Bird Escapades';
+}
