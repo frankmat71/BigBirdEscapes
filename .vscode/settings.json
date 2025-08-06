@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/dfb324d6-6afc-4e03-a30f-512f2181c11d/resourceGroups/appsvc_linux_australiaeast_basic/providers/Microsoft.Web/sites/BigBirdEscapes",
+    "appService.deploySubpath": "dist\\frank-bird"
+}
